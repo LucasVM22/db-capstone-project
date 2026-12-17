@@ -3,7 +3,7 @@ import mysql.connector as connector
 from mysql.connector import errorcode
 
 try:
-    connection = connector.connect(user = "root", password = "1234", port = "3306", host = "localhost")
+    connection = connector.connect(user = "****", password = "****", port = "3306", host = "localhost")
 except connector.Error as err:
     if err.errno == errorcode.ER_ACCESS_DENIED_ERROR:
         print("connection user or password are incorrect")
